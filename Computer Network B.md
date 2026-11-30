@@ -252,7 +252,19 @@ SSL提供的安全服务：
 - 区别于TCP：面向报文、无确认重传、无拥塞控制、加上首部就直接发。
 >[!quote]- UDP head
 ![[database/drawio/UDP head.drawio|UDP head]]
+## 应用层
 
+区域名服务器：保存本区ip和域名映射；
+![[database/IMAGE/Pasted image 20261130104637.png|515]]
 
+```mermaid
+flowchart LR
+    Init[加载配置] --> Check{参数合法?}
+    Check -->|是| Run[执行任务] --> Retry{成功?} -->|是| Out[/输出结果/]
+    Retry -->|重试| Run
+    Check & Retry -->|失败| Err[记录错误]
+```
+![[database/IMAGE/Pasted image 20261130105940.png|422]]
 
-
+客户端---本地DNS：递归查询（直接从下一级获得IP结果）
+本地DNS---域名服务器：迭代查询（DNS返回要查询的下一级DNS）
