@@ -255,6 +255,7 @@ SSL提供的安全服务：
 ## 应用层
 
 区域名服务器：保存本区ip和域名映射；
+每个域名服务器都维护一个高速缓存服务器；
 ![[database/IMAGE/Pasted image 20261130104637.png|515]]
 
 ```mermaid
@@ -268,3 +269,16 @@ flowchart LR
 
 客户端---本地DNS：递归查询（直接从下一级获得IP结果）
 本地DNS---域名服务器：迭代查询（DNS返回要查询的下一级DNS）
+
+### FTP
+---File Transfer Protocol
+
+主动模式：客户端主动发起TCP的数据连接
+被动模式：客户端等待数据连接
+
+![[database/IMAGE/Pasted image 20261130115008.png]]
+### NFS
+![[database/IMAGE/Pasted image 20261130114440.png|407]]
+
+
+### TFTP
