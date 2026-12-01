@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "信号处理/通信原理.md",
+                "file": "信号处理/随机信号分析.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "通信原理"
+              "title": "随机信号分析"
             }
           }
         ]
@@ -158,7 +158,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "信号处理/通信原理.md",
+                "file": "信号处理/随机信号分析.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -190,6 +190,10 @@
   },
   "active": "7954e5758e3d0985",
   "lastOpenFiles": [
+    "信号处理/FT.md",
+    "信号处理/sheet.md",
+    "信号处理/随机信号分析.md",
+    "信号处理/通信原理.md",
     "database/IMAGE/Pasted image 20261130160945.png",
     "database/IMAGE/Pasted image 20261130160610.png",
     "database/IMAGE/Pasted image 20261130154946.png",
@@ -197,20 +201,15 @@
     "database/IMAGE/Pasted image 20261130153932.png",
     "database/IMAGE/Pasted image 20261130153744.png",
     "database/IMAGE/Pasted image 20261130152947.png",
-    "信号处理/随机信号分析.md",
     "信号处理/pluto/Matlab.md",
     "Computer Network B.md",
     "database/IMAGE/Pasted image 20261130115008.png",
     "database/IMAGE/Pasted image 20261130114440.png",
     "database/IMAGE/Pasted image 20261130105940.png",
-    "database/IMAGE/Pasted image 20261130105506.png",
     "Antigravity Instructions.md",
     "随笔.md",
     "living/X DOT.md",
     "sakuracat.com.md",
-    "信号处理/sheet.md",
-    "信号处理/通信原理.md",
-    "信号处理/FT.md",
     "未命名/何意味.md",
     "未命名",
     "PGA112 DEBUB.md",
