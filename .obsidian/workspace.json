@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "living/X DOT.md",
+                "file": "living/Jottings.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "X DOT"
+              "title": "Jottings"
             }
           }
         ]
@@ -158,7 +158,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "living/X DOT.md",
+                "file": "living/Jottings.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -190,6 +190,13 @@
   },
   "active": "7954e5758e3d0985",
   "lastOpenFiles": [
+    "living/X DOT.md",
+    "living/Jottings.md",
+    "experience/PCB四层板.md",
+    "experience/CNC.md",
+    "experience/乒乓.md",
+    "experience/股.md",
+    "experience/CS2.md",
     "信号处理/pluto/实验三报告.md",
     "信号处理/通信原理.md",
     "信号处理/FT.md",
@@ -210,7 +217,6 @@
     "database/IMAGE/Pasted image 20261130105940.png",
     "Antigravity Instructions.md",
     "随笔.md",
-    "living/X DOT.md",
     "sakuracat.com.md",
     "未命名/何意味.md",
     "未命名",
@@ -222,7 +228,6 @@
     "Physics.md",
     "cubli log.md",
     "Obsidian help.md",
-    "信号处理/sheet_排版与校对说明.md",
     "信号处理/sheet_原文原图_两页微调版.pdf",
     "信号处理/sheet_A4双面打印版.pdf",
     "database/drawio/UDP head.drawio",
@@ -231,11 +236,7 @@
     "database/IMAGE/resources/background_clothing_conf/icon/b3eb85934d51812c0792c30142b23042.jpg-lx2",
     "database/IMAGE/resources/background_clothing_conf/icon/a0e544ac9e0767eede5ab51812ab2e35.jpg-lx2",
     "database/IMAGE/resources/background_clothing_conf/icon/05712491f0941b64bbe6cfe94e16cd71.jpg-lx2",
-    "信号处理/DFT.md",
-    "language/UV NOTE.md",
     "test0001.canvas",
-    "experience/股.md",
-    "experience/PCB四层板.md",
     "database/embeded/esp32.canvas",
     "software/cline.canvas",
     "OS/FreeRTOS/sub_canvas.canvas",
