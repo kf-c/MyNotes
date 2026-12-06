@@ -7,5 +7,9 @@ DDR，即Double Data Rate，在上升沿传一次数据，在下降沿再传一�
 
 
 DDR5 Die内部实现如下：
-yo
+由
+$$
+6400MT/s = 400M/Hz \times16
+$$
+提高BL，即提高频率；相应地，为恰好满足128bit带宽，**降低单通道位宽**（x bit）。
 ![[database/IMAGE/Pasted image 20261206180309.png]]
