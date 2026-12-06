@@ -22,8 +22,10 @@
         <mxCell id="McMJJxBX_xIezk_-XupJ-9" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="64bit" vertex="1">
           <mxGeometry height="30" width="60" x="170" as="geometry" />
         </mxCell>
-        <mxCell id="McMJJxBX_xIezk_-XupJ-26" edge="1" parent="1" source="McMJJxBX_xIezk_-XupJ-11" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="McMJJxBX_xIezk_-XupJ-25" value="">
-          <mxGeometry relative="1" as="geometry" />
+        <mxCell id="McMJJxBX_xIezk_-XupJ-26" edge="1" parent="1" source="McMJJxBX_xIezk_-XupJ-11" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="610" y="-152.5" as="targetPoint" />
+          </mxGeometry>
         </mxCell>
         <mxCell id="McMJJxBX_xIezk_-XupJ-11" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="x bit" vertex="1">
           <mxGeometry height="30" width="60" x="520" y="-167.5" as="geometry" />
@@ -43,20 +45,23 @@
         <mxCell id="McMJJxBX_xIezk_-XupJ-23" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="128bit" vertex="1">
           <mxGeometry height="30" width="60" x="350" y="180" as="geometry" />
         </mxCell>
-        <mxCell id="McMJJxBX_xIezk_-XupJ-25" parent="1" style="ellipse;shape=cloud;whiteSpace=wrap;html=1;rounded=0;" value="构成独立传输通道的最小位宽" vertex="1">
-          <mxGeometry height="75" width="110" x="610" y="-190" as="geometry" />
-        </mxCell>
-        <mxCell id="McMJJxBX_xIezk_-XupJ-29" edge="1" parent="1" source="McMJJxBX_xIezk_-XupJ-27" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="McMJJxBX_xIezk_-XupJ-28" value="">
+        <mxCell id="McMJJxBX_xIezk_-XupJ-37" edge="1" parent="1" source="McMJJxBX_xIezk_-XupJ-27" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="McMJJxBX_xIezk_-XupJ-35" value="">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
         <mxCell id="McMJJxBX_xIezk_-XupJ-27" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=none;fillStyle=solid;" value="" vertex="1">
           <mxGeometry height="140" width="110" x="500" y="-115" as="geometry" />
         </mxCell>
-        <mxCell id="McMJJxBX_xIezk_-XupJ-28" parent="1" style="ellipse;shape=cloud;whiteSpace=wrap;html=1;fillColor=none;rounded=1;fillStyle=solid;" value="单根物理内存条" vertex="1">
-          <mxGeometry height="80" width="120" x="685" y="-85" as="geometry" />
+        <mxCell id="McMJJxBX_xIezk_-XupJ-34" parent="1" style="whiteSpace=wrap;html=1;shape=mxgraph.basic.cloud_rect" value="构成独立传输通道的最小数据位宽" vertex="1">
+          <mxGeometry height="62.5" width="140" x="610" y="-183.75" as="geometry" />
         </mxCell>
-        <mxCell id="McMJJxBX_xIezk_-XupJ-30" parent="1" style="ellipse;shape=cloud;whiteSpace=wrap;html=1;" value="" vertex="1">
-          <mxGeometry height="170" width="300" x="490" y="95" as="geometry" />
+        <mxCell id="McMJJxBX_xIezk_-XupJ-35" parent="1" style="whiteSpace=wrap;html=1;shape=mxgraph.basic.cloud_rect" value="单根物理内存条" vertex="1">
+          <mxGeometry height="40" width="110" x="630" y="-65" as="geometry" />
+        </mxCell>
+        <mxCell id="McMJJxBX_xIezk_-XupJ-39" parent="1" style="whiteSpace=wrap;html=1;shape=mxgraph.basic.cloud_rect;align=left;spacingLeft=5;" value="民用CPU每次读写内存的最小单元（缓存行Cache Line）固定为64Byte(即512bit)，数据位宽为128bit。对DDR5，需要两根内存条（32bit*2*2）才能占满128bit带宽，对单通道，需要16拍（16*32）才能到64Byte缓存行，即BL=16（突发长度Burst Length，对三连发m4a1，称之为3-round burst）。&lt;br style=&quot;padding: 0px; margin: 0px;&quot;&gt;若内存条超过两根，由于128bit带宽限制，实际收发采用时分复用。" vertex="1">
+          <mxGeometry height="155" width="260" x="540" y="102.5" as="geometry" />
+        </mxCell>
+        <mxCell id="McMJJxBX_xIezk_-XupJ-41" parent="1" style="whiteSpace=wrap;html=1;shape=mxgraph.basic.cloud_rect;strokeColor=default;align=left;verticalAlign=middle;spacingLeft=5;fontFamily=Helvetica;fontSize=12;fontColor=default;fillColor=default;" value="LPDDR5：16bit*4&lt;div&gt;LPDDR6：12bit*8&lt;/div&gt;" vertex="1">
+          <mxGeometry height="250" width="400" x="240" y="350" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>
