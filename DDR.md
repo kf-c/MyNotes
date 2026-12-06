@@ -6,4 +6,6 @@ DDR，即Double Data Rate，在上升沿传一次数据，在下降沿再传一�
 >若内存条超过两根，由于128bit带宽限制，实际收发采用时分复用。
 
 
+DDR5 Die内部实现如下：
+yo
 ![[database/IMAGE/Pasted image 20261206180309.png]]
