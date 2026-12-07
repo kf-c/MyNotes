@@ -282,3 +282,8 @@ flowchart LR
 
 
 ### TFTP
+Triviral FTP /琐碎的/
+基于UDP，传输应用层协议类似简化的TCP。
+
+### 万维网
+万维网是一个大规模的、联机式的、分 布式的信息储藏所，不是网络，它通过链接的方式获取特定站点的特定信息，链接协议（即客户端和服务器的交互xi）为**http**（hypertxt transfer protoco
