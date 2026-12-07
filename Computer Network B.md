@@ -241,7 +241,7 @@ $$
 
 SSL提供的安全服务：
 服务器、客户端鉴别，数据加密。
-![[database/IMAGE/Pasted image 20261123203117.png|449]]
+	![[database/IMAGE/Pasted image 20261123203117.png|449]]
 
 
 ### UDP
@@ -273,8 +273,8 @@ flowchart LR
 ### FTP
 ---File Transfer Protocol
 
-主动模式：客户端主动发起TCP的数据连接
-被动模式：客户端等待数据连接
+主动模式：sever主动
+被动模式：sever被动等client起TCP的数据连接
 
 ![[database/IMAGE/Pasted image 20261130115008.png]]
 ### NFS
@@ -296,3 +296,11 @@ Triviral FTP /琐碎的/
 四、etc
 XML：对html的补充，适用于表格等结构化数据；
 JSON：比xtml更简单，应用最广；
+五、CDN（Content Delivery Network）
+服务器租用来存放静态网页，均衡负载和时间，优化客户端体验。
+六、email
+发送协议：
+smtp，基于tcp，面向连接，客户-服务器方式；
+接收协议：
+pap3，imap
+电子邮件安全：pgp协议（preety good protocol）
