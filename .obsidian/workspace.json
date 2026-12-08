@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "信号处理/通信原理.md",
+                "file": "log/cubli log.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "通信原理"
+              "title": "cubli log"
             }
           }
         ]
@@ -158,7 +158,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "信号处理/通信原理.md",
+                "file": "log/cubli log.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -190,13 +190,14 @@
   },
   "active": "f47d74005af05c04",
   "lastOpenFiles": [
+    "experience/CUBLI.md",
+    "experience/Jottings.md",
+    "experience/DDR.md",
+    "experience/CS2.md",
+    "信号处理/通信原理.md",
     "Computer Network B.md",
     "database/IMAGE/Pasted image 20261207215336.png",
     "database/IMAGE/Pasted image 20261207200057.png",
-    "信号处理/通信原理.md",
-    "experience/DDR.md",
-    "experience/CUBLI.md",
-    "experience/Jottings.md",
     "experience/X DOT.md",
     "experience/乒乓.md",
     "experience/CNC.md",
@@ -206,7 +207,6 @@
     "Physics.md",
     "log/routine.md",
     "log/codex log.md",
-    "experience/CS2.md",
     "experience/股.md",
     "prompt.md",
     "database/drawio/DDR.drawio",
