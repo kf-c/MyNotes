@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "log/cubli log.md",
+                "file": "信号处理/随机信号分析.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "cubli log"
+              "title": "随机信号分析"
             }
           }
         ]
@@ -158,7 +158,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "log/cubli log.md",
+                "file": "信号处理/随机信号分析.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -190,6 +190,10 @@
   },
   "active": "f47d74005af05c04",
   "lastOpenFiles": [
+    "README.md",
+    "随笔.md",
+    "Antigravity Instructions.md",
+    "log/cubli log.md",
     "experience/CUBLI.md",
     "experience/Jottings.md",
     "experience/DDR.md",
@@ -202,7 +206,6 @@
     "experience/乒乓.md",
     "experience/CNC.md",
     "experience/PCB四层板.md",
-    "log/cubli log.md",
     "log/8.30.md",
     "Physics.md",
     "log/routine.md",
@@ -210,11 +213,8 @@
     "experience/股.md",
     "prompt.md",
     "database/drawio/DDR.drawio",
-    "Antigravity Instructions.md",
     "OS/FreeRTOS/sub_canvas.canvas",
-    "README.md",
     "Obsidian help.md",
-    "随笔.md",
     "未命名.md",
     "database/IMAGE/Pasted image 20261206180309.png",
     "信号处理/pluto/实验三报告.md",
