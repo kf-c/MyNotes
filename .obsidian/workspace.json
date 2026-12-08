@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Computer Network B.md",
+                "file": "信号处理/通信原理.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Computer Network B"
+              "title": "通信原理"
             }
           }
         ]
@@ -158,7 +158,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "Computer Network B.md",
+                "file": "信号处理/通信原理.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -190,8 +190,9 @@
   },
   "active": "f47d74005af05c04",
   "lastOpenFiles": [
-    "database/IMAGE/Pasted image 20261207200057.png",
     "Computer Network B.md",
+    "database/IMAGE/Pasted image 20261207215336.png",
+    "database/IMAGE/Pasted image 20261207200057.png",
     "信号处理/通信原理.md",
     "experience/DDR.md",
     "experience/CUBLI.md",
@@ -226,8 +227,6 @@
     "database/IMAGE/Pasted image 20261130153932.png",
     "database/IMAGE/Pasted image 20261130153744.png",
     "database/IMAGE/Pasted image 20261130152947.png",
-    "database/IMAGE/Pasted image 20261130115008.png",
-    "database/IMAGE/Pasted image 20261130114440.png",
     "未命名",
     "信号处理/pluto",
     "信号处理/sheet_原文原图_两页微调版.pdf",

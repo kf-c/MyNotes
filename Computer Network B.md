@@ -304,3 +304,7 @@ smtp，基于tcp，面向连接，客户-服务器方式；
 接收协议：
 pap3，imap
 电子邮件安全：pgp协议（preety good protocol）
+
+七、SNMP
+--简单网络管理协议
+![[database/IMAGE/Pasted image 20261207215336.png|609]]
