@@ -31,3 +31,20 @@ $$
 ## 10.14
 进行到（23）
 （24）？
+
+## 12.9 go on
+### add
+- 记欧拉角 $\phi = (\alpha, \beta, \gamma)^T$，则坐标系I绕z轴旋转 $\alpha$, 再绕I’的y轴旋转 $\beta$,再绕I''的x轴旋转 $\gamma$,最终得到I''',即坐标系B.用矩阵 ${}^B_I R$ 表示该坐标变换过程。
+### process
+由加速度计测出重力投影，反解欧拉角：
+$$
+\begin{cases}
+\hat{g}_x = g_0 \sin\beta \\
+\hat{g}_y = -g_0 \sin\gamma \cos\beta \\
+\hat{g}_z = -g_0 \cos\gamma \cos\beta
+\end{cases}
+$$
+考虑到加速度计受高频噪声和震动干扰大，而陀螺仪积分容易漂移，所以单片机里跑一个**融合滤波器**（入门最常用**互补滤波**或 **Mahony / 卡尔曼滤波**），把两者扬长避短拼在一起。用最直观的一维互补滤波写出来，本质就是加权平均： 
+$$
+\theta[k] = \underbrace{0.98 \cdot \big(\theta[k-1] + \dot{\theta}_{\text{gyro}} \cdot \Delta t\big)}_{\text{短期动态主要信丝滑的陀螺仪}} + \underbrace{0.02 \cdot \theta_{\text{acc}}[k]}_{\text{长期靠重力慢慢把漂移拉回来}}
+$$
