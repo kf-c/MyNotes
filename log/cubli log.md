@@ -34,8 +34,10 @@ $$
 
 ## 12.9 go on
 ### add
-- 记欧拉角 $\phi = (\alpha, \beta, \gamma)^T$，则坐标系I绕z轴旋转 $\alpha$, 再绕I’的y轴旋转 $\beta$,再绕I''的x轴旋转 $\gamma$,最终得到I''',即坐标系B.用矩阵 ${}^B_I R$ 表示该坐标变换过程。
+#### 欧拉角
+ 记欧拉角 $\phi = (\alpha, \beta, \gamma)^T$，则坐标系I绕z轴旋转 $\alpha$, 再绕I’的y轴旋转 $\beta$,再绕I''的x轴旋转 $\gamma$,最终得到I''',即坐标系B.用矩阵 ${}^B_I R$ 表示该坐标变换过程。
 ### process
+#### R的获取
 由加速度计测出重力投影，反解欧拉角：
 $$
 \begin{cases}
