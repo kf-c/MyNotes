@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "log/cubli log.md",
+                "file": "随笔.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "cubli log"
+              "title": "随笔"
             }
           }
         ]
@@ -158,7 +158,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "log/cubli log.md",
+                "file": "随笔.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -190,6 +190,7 @@
   },
   "active": "f47d74005af05c04",
   "lastOpenFiles": [
+    "log/cubli log.md",
     "experience/CUBLI.md",
     "信号处理/sheet.md",
     "信号处理/FT.md",
@@ -197,7 +198,6 @@
     "README.md",
     "随笔.md",
     "Antigravity Instructions.md",
-    "log/cubli log.md",
     "experience/Jottings.md",
     "experience/DDR.md",
     "experience/CS2.md",
