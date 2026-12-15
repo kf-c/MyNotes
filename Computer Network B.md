@@ -210,7 +210,7 @@ IP安全数据报
 --- Congection Control
 ![[database/IMAGE/Pasted image 20261123192331.png|455]]
 1. 慢开始和拥塞避免算法
-
+TCP发送窗（即单次报文段数量） = min{cwnd，rwnd}
 ![[database/IMAGE/Pasted image 20261123193936.png|661]]
 
 ##### 网络层成因的拥塞
