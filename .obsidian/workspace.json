@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "信号处理/随机信号分析.md",
+                "file": "随笔.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "随机信号分析"
+              "title": "随笔"
             }
           }
         ]
@@ -158,7 +158,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "信号处理/随机信号分析.md",
+                "file": "随笔.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -190,13 +190,13 @@
   },
   "active": "e7e89e44aee8c534",
   "lastOpenFiles": [
+    "信号处理/随机信号分析.md",
     "随笔.md",
     "信号处理/通信原理.md",
     "database/IMAGE/Pasted image 20261214212609.png",
     "database/IMAGE/Pasted image 20261214212222.png",
     "database/IMAGE/Pasted image 20261214210208.png",
     "database/IMAGE/Pasted image 20261214155144.png",
-    "信号处理/随机信号分析.md",
     "database/IMAGE/Pasted image 20261214150315.png",
     "database/IMAGE/Pasted image 20261214150027.png",
     "Antigravity Instructions.md",
