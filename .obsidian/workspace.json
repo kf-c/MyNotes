@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Computer Network B.md",
+                "file": "随笔.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Computer Network B"
+              "title": "随笔"
             }
           }
         ]
@@ -158,7 +158,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "Computer Network B.md",
+                "file": "随笔.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -190,6 +190,7 @@
   },
   "active": "e7e89e44aee8c534",
   "lastOpenFiles": [
+    "Computer Network B.md",
     "log/cubli log.md",
     "信号处理/pluto/实验三报告.md",
     "database/IMAGE/exp3_task3_symbol_demod.png",
@@ -204,7 +205,6 @@
     "信号处理/随机信号分析.md",
     "信号处理/通信原理.md",
     "随笔.md",
-    "Computer Network B.md",
     "database/IMAGE/Pasted image 20261214212609.png",
     "database/IMAGE/Pasted image 20261214212222.png",
     "Antigravity Instructions.md",
