@@ -27,12 +27,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "tmp.md",
+                "file": "随笔.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "tmp"
+              "title": "随笔"
             }
           }
         ],
@@ -173,7 +173,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "tmp.md",
+                "file": "随笔.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -205,8 +205,8 @@
   },
   "active": "29271bfb77801164",
   "lastOpenFiles": [
-    "随笔.md",
     "tmp.md",
+    "随笔.md",
     "信号处理/通信原理.md",
     "database/IMAGE/Pasted image 20261221161050.png",
     "database/IMAGE/Pasted image 20261221155710.png",
