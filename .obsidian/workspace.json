@@ -37,9 +37,26 @@
               "icon": "lucide-file",
               "title": "随笔"
             }
+          },
+          {
+            "id": "b7e4d780d509e6c5",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "file:D:/Documents/tmp/马克思主义基本原理_考前突击复习资料.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
+              },
+              "icon": "lucide-file",
+              "title": "马克思主义基本原理_考前突击复习资料"
+            }
           }
         ],
-        "currentTab": 1
+        "currentTab": 2
       }
     ],
     "direction": "vertical"
@@ -176,7 +193,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "随笔.md",
+                "file": "file:D:/Documents/tmp/马克思主义基本原理_考前突击复习资料.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -206,7 +223,7 @@
       "drawio-editor:Create new drawio diagram": false
     }
   },
-  "active": "29271bfb77801164",
+  "active": "b7e4d780d509e6c5",
   "lastOpenFiles": [
     "database/IMAGE/Pasted image 20261224124942.png",
     "tmp.md",
