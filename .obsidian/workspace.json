@@ -44,7 +44,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "file:D:/Documents/tmp/马克思主义基本原理_考前突击复习资料.md",
+                "file": "随笔.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": null,
@@ -52,7 +52,7 @@
                 "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "马克思主义基本原理_考前突击复习资料"
+              "title": "随笔"
             }
           }
         ],
@@ -193,7 +193,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "file:D:/Documents/tmp/马克思主义基本原理_考前突击复习资料.md",
+                "file": "随笔.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -225,10 +225,11 @@
   },
   "active": "b7e4d780d509e6c5",
   "lastOpenFiles": [
+    "信号处理/通信原理.md",
+    "file:D:/Documents/tmp/马克思主义基本原理_考前突击复习资料.md",
     "database/IMAGE/Pasted image 20261224124942.png",
     "tmp.md",
     "随笔.md",
-    "信号处理/通信原理.md",
     "database/IMAGE/Pasted image 20261221161050.png",
     "database/IMAGE/Pasted image 20261221155710.png",
     "database/IMAGE/屏幕截图 2026-12-21 151328.png",
@@ -247,7 +248,6 @@
     "database/IMAGE/exp3_task3_builtin_eyediagram.png",
     "database/IMAGE/exp3_task3_eye_comparison.png",
     "database/IMAGE/exp3_task3_cluster_recognition.png",
-    "database/IMAGE/exp3_task3_band_sweep.png",
     "信号处理/Quadrature Sampling.md",
     "信号处理/随机信号分析.md",
     "Antigravity Instructions.md",
