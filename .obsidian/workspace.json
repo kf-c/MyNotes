@@ -44,7 +44,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Computer Network B.md",
+                "file": "experience/X DOT.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": null,
@@ -52,7 +52,7 @@
                 "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "Computer Network B"
+              "title": "X DOT"
             }
           }
         ],
@@ -227,6 +227,7 @@
   "active": "b7e4d780d509e6c5",
   "lastOpenFiles": [
     "随笔.md",
+    "Computer Network B.md",
     "信号处理/通信原理.md",
     "file:D:/Documents/tmp/马克思主义基本原理_考前突击复习资料.md",
     "database/IMAGE/Pasted image 20261224124942.png",
@@ -242,7 +243,6 @@
     "experience/CUBLI.md",
     "experience/股.md",
     "experience/乒乓.md",
-    "Computer Network B.md",
     "log/cubli log.md",
     "信号处理/pluto/实验三报告.md",
     "database/IMAGE/exp3_task3_symbol_demod.png",
