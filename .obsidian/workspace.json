@@ -54,21 +54,9 @@
               "icon": "lucide-file",
               "title": "随笔"
             }
-          },
-          {
-            "id": "6ac5400c1fcdf620",
-            "type": "leaf",
-            "state": {
-              "type": "drawio-file-view",
-              "state": {
-                "file": "database/drawio/Untitled Diagram 1798456604763.drawio"
-              },
-              "icon": "pencil-ruler",
-              "title": "Untitled Diagram 1798456604763"
-            }
           }
         ],
-        "currentTab": 3
+        "currentTab": 2
       }
     ],
     "direction": "vertical"
@@ -236,10 +224,10 @@
       "drawio-editor:Create new drawio diagram": false
     }
   },
-  "active": "6ac5400c1fcdf620",
+  "active": "b7e4d780d509e6c5",
   "lastOpenFiles": [
-    "随笔.md",
     "database/drawio/Untitled Diagram 1798456604763.drawio",
+    "随笔.md",
     "experience/X DOT.md",
     "Computer Network B.md",
     "信号处理/通信原理.md",
