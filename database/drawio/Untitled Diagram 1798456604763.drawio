@@ -1,0 +1,86 @@
+<mxfile host="127.0.0.1">
+  <diagram id="0" name="Page-1">
+    <mxGraphModel dx="778" dy="554" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="TqdXRPuqLE5ccACaY0yI-27" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=none;" value="" vertex="1">
+          <mxGeometry height="170" width="250" x="165" y="40" as="geometry" />
+        </mxCell>
+        <mxCell id="TqdXRPuqLE5ccACaY0yI-7" edge="1" parent="1" source="TqdXRPuqLE5ccACaY0yI-1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;fontFamily=Helvetica;fontSize=12;fontColor=default;" target="TqdXRPuqLE5ccACaY0yI-6" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="TqdXRPuqLE5ccACaY0yI-16" edge="1" parent="1" source="TqdXRPuqLE5ccACaY0yI-1" style="rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;fontFamily=Helvetica;fontSize=12;fontColor=default;startArrow=classic;startFill=1;" target="TqdXRPuqLE5ccACaY0yI-2">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="TqdXRPuqLE5ccACaY0yI-18" connectable="0" parent="TqdXRPuqLE5ccACaY0yI-16" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontFamily=Helvetica;fontSize=12;fontColor=default;" value="辩证关系" vertex="1">
+          <mxGeometry relative="1" x="0.0028" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="TqdXRPuqLE5ccACaY0yI-1" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="生产力" vertex="1">
+          <mxGeometry height="30" width="60" x="177" y="90" as="geometry" />
+        </mxCell>
+        <mxCell id="TqdXRPuqLE5ccACaY0yI-10" edge="1" parent="1" source="TqdXRPuqLE5ccACaY0yI-2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;fontFamily=Helvetica;fontSize=12;fontColor=default;" target="TqdXRPuqLE5ccACaY0yI-8" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="TqdXRPuqLE5ccACaY0yI-2" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="生产关系" vertex="1">
+          <mxGeometry height="30" width="60" x="340" y="90" as="geometry" />
+        </mxCell>
+        <mxCell id="TqdXRPuqLE5ccACaY0yI-6" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="概念" vertex="1">
+          <mxGeometry height="30" width="60" x="177" y="40" as="geometry" />
+        </mxCell>
+        <mxCell id="TqdXRPuqLE5ccACaY0yI-8" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="概念" vertex="1">
+          <mxGeometry height="30" width="60" x="340" y="40" as="geometry" />
+        </mxCell>
+        <mxCell id="TqdXRPuqLE5ccACaY0yI-19" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="规律" vertex="1">
+          <mxGeometry height="30" width="60" x="260" y="150" as="geometry" />
+        </mxCell>
+        <mxCell id="TqdXRPuqLE5ccACaY0yI-23" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;fontFamily=Helvetica;fontSize=12;fontColor=default;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="TqdXRPuqLE5ccACaY0yI-19" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="290" y="120" as="sourcePoint" />
+            <mxPoint x="360" y="130" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="TqdXRPuqLE5ccACaY0yI-26" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="意义" vertex="1">
+          <mxGeometry height="30" width="60" x="260" y="180" as="geometry" />
+        </mxCell>
+        <mxCell id="TqdXRPuqLE5ccACaY0yI-35" edge="1" parent="1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;fontFamily=Helvetica;fontSize=12;fontColor=default;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="560.0285714285715" y="70" as="sourcePoint" />
+            <mxPoint x="560" y="90" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="TqdXRPuqLE5ccACaY0yI-31" edge="1" parent="1" source="TqdXRPuqLE5ccACaY0yI-29" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;fontFamily=Helvetica;fontSize=12;fontColor=default;" target="TqdXRPuqLE5ccACaY0yI-30" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="TqdXRPuqLE5ccACaY0yI-29" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="概念：社会历史发展的根本动力" vertex="1">
+          <mxGeometry height="30" width="120" x="500" y="100" as="geometry" />
+        </mxCell>
+        <mxCell id="TqdXRPuqLE5ccACaY0yI-30" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="三大表现" vertex="1">
+          <mxGeometry height="30" width="120" x="500" y="160" as="geometry" />
+        </mxCell>
+        <mxCell id="TqdXRPuqLE5ccACaY0yI-41" edge="1" parent="1" source="TqdXRPuqLE5ccACaY0yI-36" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;fontFamily=Helvetica;fontSize=12;fontColor=default;" target="TqdXRPuqLE5ccACaY0yI-40" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="TqdXRPuqLE5ccACaY0yI-36" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="社会主要矛盾" vertex="1">
+          <mxGeometry height="30" width="90" x="710" y="50" as="geometry" />
+        </mxCell>
+        <mxCell id="TqdXRPuqLE5ccACaY0yI-38" edge="1" parent="1" source="TqdXRPuqLE5ccACaY0yI-37" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;fontFamily=Helvetica;fontSize=12;fontColor=default;startArrow=classic;startFill=1;" target="TqdXRPuqLE5ccACaY0yI-36">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="TqdXRPuqLE5ccACaY0yI-39" connectable="0" parent="TqdXRPuqLE5ccACaY0yI-38" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontFamily=Helvetica;fontSize=12;fontColor=default;" value="辩证关系" vertex="1">
+          <mxGeometry relative="1" x="0.1102" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="TqdXRPuqLE5ccACaY0yI-37" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="社会基本矛盾" vertex="1">
+          <mxGeometry height="30" width="90" x="515" y="50" as="geometry" />
+        </mxCell>
+        <mxCell id="TqdXRPuqLE5ccACaY0yI-40" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="概念" vertex="1">
+          <mxGeometry height="30" width="90" x="710" y="100" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

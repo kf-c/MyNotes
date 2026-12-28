@@ -44,7 +44,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "experience/X DOT.md",
+                "file": "随笔.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": null,
@@ -52,11 +52,23 @@
                 "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "X DOT"
+              "title": "随笔"
+            }
+          },
+          {
+            "id": "6ac5400c1fcdf620",
+            "type": "leaf",
+            "state": {
+              "type": "drawio-file-view",
+              "state": {
+                "file": "database/drawio/Untitled Diagram 1798456604763.drawio"
+              },
+              "icon": "pencil-ruler",
+              "title": "Untitled Diagram 1798456604763"
             }
           }
         ],
-        "currentTab": 2
+        "currentTab": 3
       }
     ],
     "direction": "vertical"
@@ -224,9 +236,11 @@
       "drawio-editor:Create new drawio diagram": false
     }
   },
-  "active": "b7e4d780d509e6c5",
+  "active": "6ac5400c1fcdf620",
   "lastOpenFiles": [
     "随笔.md",
+    "database/drawio/Untitled Diagram 1798456604763.drawio",
+    "experience/X DOT.md",
     "Computer Network B.md",
     "信号处理/通信原理.md",
     "file:D:/Documents/tmp/马克思主义基本原理_考前突击复习资料.md",
@@ -237,7 +251,6 @@
     "database/IMAGE/屏幕截图 2026-12-21 151328.png",
     "database/IMAGE/Pasted image 20261221151332.png",
     "database/IMAGE/Pasted image 20261221145228.png",
-    "experience/X DOT.md",
     "experience/Jottings.md",
     "experience/DDR.md",
     "experience/CUBLI.md",
@@ -261,7 +274,6 @@
     "log/8.30.md",
     "Physics.md",
     "log/routine.md",
-    "log/codex log.md",
     "database/drawio/DDR.drawio",
     "OS/FreeRTOS/sub_canvas.canvas",
     "未命名",
@@ -272,7 +284,6 @@
     "信号处理/sheet_原文原图_两页微调版.html",
     "信号处理/sheet_A4双面打印版.html",
     "database/IMAGE/resources/background_clothing_conf/icon/b3eb85934d51812c0792c30142b23042.jpg-lx2",
-    "database/IMAGE/resources/background_clothing_conf/icon/a0e544ac9e0767eede5ab51812ab2e35.jpg-lx2",
     "test0001.canvas",
     "database/embeded/esp32.canvas",
     "software/cline.canvas",
