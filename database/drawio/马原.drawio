@@ -1,11 +1,14 @@
 <mxfile host="127.0.0.1">
   <diagram id="0" name="Page-1">
-    <mxGraphModel dx="1333" dy="950" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+    <mxGraphModel dx="583" dy="416" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
+        <mxCell id="TqdXRPuqLE5ccACaY0yI-64" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=none;" value="" vertex="1">
+          <mxGeometry height="160" width="290" x="500" y="350" as="geometry" />
+        </mxCell>
         <mxCell id="TqdXRPuqLE5ccACaY0yI-56" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=none;" value="" vertex="1">
-          <mxGeometry height="160" width="290" x="150" y="300" as="geometry" />
+          <mxGeometry height="160" width="290" x="1310" y="275" as="geometry" />
         </mxCell>
         <mxCell id="TqdXRPuqLE5ccACaY0yI-46" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=none;" value="" vertex="1">
           <mxGeometry height="200" width="425" x="900" y="25" as="geometry" />
@@ -95,50 +98,182 @@
         <mxCell id="TqdXRPuqLE5ccACaY0yI-44" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="资本主义基本矛盾&amp;amp;经济危机" vertex="1">
           <mxGeometry height="30" width="170" x="915" y="35" as="geometry" />
         </mxCell>
-        <mxCell id="TqdXRPuqLE5ccACaY0yI-52" edge="1" parent="1" source="TqdXRPuqLE5ccACaY0yI-47" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;fontFamily=Helvetica;fontSize=12;fontColor=default;" target="TqdXRPuqLE5ccACaY0yI-50" value="">
-          <mxGeometry relative="1" as="geometry" />
-        </mxCell>
-        <mxCell id="TqdXRPuqLE5ccACaY0yI-53" edge="1" parent="1" source="TqdXRPuqLE5ccACaY0yI-47" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;fontFamily=Helvetica;fontSize=12;fontColor=default;" target="TqdXRPuqLE5ccACaY0yI-48" value="">
-          <mxGeometry relative="1" as="geometry" />
-        </mxCell>
-        <mxCell id="TqdXRPuqLE5ccACaY0yI-55" edge="1" parent="1" source="TqdXRPuqLE5ccACaY0yI-47" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;fontFamily=Helvetica;fontSize=12;fontColor=default;" target="TqdXRPuqLE5ccACaY0yI-54" value="">
-          <mxGeometry relative="1" as="geometry" />
-        </mxCell>
-        <mxCell id="TqdXRPuqLE5ccACaY0yI-47" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="人民群众是历史的创造者" vertex="1">
-          <mxGeometry height="30" width="140" x="150" y="370" as="geometry" />
-        </mxCell>
-        <mxCell id="TqdXRPuqLE5ccACaY0yI-48" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="三大表现" vertex="1">
-          <mxGeometry height="30" width="60" x="190" y="430" as="geometry" />
-        </mxCell>
-        <mxCell id="TqdXRPuqLE5ccACaY0yI-50" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="制约条件" vertex="1">
-          <mxGeometry height="30" width="60" x="190" y="310" as="geometry" />
-        </mxCell>
-        <mxCell id="TqdXRPuqLE5ccACaY0yI-54" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="马克思主义群众观点、群众路线" vertex="1">
-          <mxGeometry height="30" width="125" x="315" y="370" as="geometry" />
-        </mxCell>
         <mxCell id="TqdXRPuqLE5ccACaY0yI-59" edge="1" parent="1" source="TqdXRPuqLE5ccACaY0yI-57" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;fontFamily=Helvetica;fontSize=12;fontColor=default;" target="TqdXRPuqLE5ccACaY0yI-58" value="">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
         <mxCell id="TqdXRPuqLE5ccACaY0yI-57" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="哲学" vertex="1">
-          <mxGeometry height="30" width="60" x="510" y="340" as="geometry" />
+          <mxGeometry height="30" width="60" x="520" y="397" as="geometry" />
         </mxCell>
         <mxCell id="TqdXRPuqLE5ccACaY0yI-58" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="哲学基本问题" vertex="1">
-          <mxGeometry height="30" width="60" x="590" y="340" as="geometry" />
+          <mxGeometry height="30" width="60" x="600" y="397" as="geometry" />
         </mxCell>
-        <mxCell id="TqdXRPuqLE5ccACaY0yI-63" edge="1" parent="1" source="TqdXRPuqLE5ccACaY0yI-60" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;fontFamily=Helvetica;fontSize=12;fontColor=default;" target="TqdXRPuqLE5ccACaY0yI-62">
-          <mxGeometry relative="1" as="geometry" />
+        <mxCell id="TqdXRPuqLE5ccACaY0yI-63" edge="1" parent="1" source="TqdXRPuqLE5ccACaY0yI-60" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;fontFamily=Helvetica;fontSize=12;fontColor=default;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="730" y="462.0000000000002" as="targetPoint" />
+          </mxGeometry>
         </mxCell>
         <mxCell id="TqdXRPuqLE5ccACaY0yI-60" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="马克思主义物质范畴（物质定义、唯一特性、根本属性）" vertex="1">
-          <mxGeometry height="30" width="150" x="520" y="390" as="geometry" />
+          <mxGeometry height="30" width="150" x="530" y="447" as="geometry" />
         </mxCell>
         <mxCell id="TqdXRPuqLE5ccACaY0yI-62" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="意义" vertex="1">
-          <mxGeometry height="30" width="60" x="720" y="390" as="geometry" />
+          <mxGeometry height="30" width="60" x="730" y="447" as="geometry" />
         </mxCell>
-        <mxCell id="TqdXRPuqLE5ccACaY0yI-64" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=none;" value="" vertex="1">
-          <mxGeometry height="160" width="290" x="480" y="300" as="geometry" />
+        <mxCell id="6pE9rw4xzMWcOqQiLWUx-4" edge="1" parent="1" source="TqdXRPuqLE5ccACaY0yI-65" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;fontFamily=Helvetica;fontSize=12;fontColor=default;" target="6pE9rw4xzMWcOqQiLWUx-3" value="">
+          <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="TqdXRPuqLE5ccACaY0yI-65" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="对立统一规律是唯物辩证法的实质和核心的原因" vertex="1">
-          <mxGeometry height="30" width="150" x="940" y="300" as="geometry" />
+        <mxCell id="6pE9rw4xzMWcOqQiLWUx-27" connectable="0" parent="6pE9rw4xzMWcOqQiLWUx-4" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontFamily=Helvetica;fontSize=12;fontColor=default;" value="核心：矛盾是事物发展变化的源泉和动力" vertex="1">
+          <mxGeometry relative="1" x="-0.2125" as="geometry">
+            <mxPoint y="1" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="6pE9rw4xzMWcOqQiLWUx-32" edge="1" parent="1" source="TqdXRPuqLE5ccACaY0yI-65" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;fontFamily=Helvetica;fontSize=12;fontColor=default;" target="6pE9rw4xzMWcOqQiLWUx-31" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="TqdXRPuqLE5ccACaY0yI-65" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="对立统一规律" vertex="1">
+          <mxGeometry height="30" width="150" x="930" y="675" as="geometry" />
+        </mxCell>
+        <mxCell id="6pE9rw4xzMWcOqQiLWUx-6" edge="1" parent="1" source="6pE9rw4xzMWcOqQiLWUx-1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;fontFamily=Helvetica;fontSize=12;fontColor=default;" target="6pE9rw4xzMWcOqQiLWUx-5" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="6pE9rw4xzMWcOqQiLWUx-7" edge="1" parent="1" source="6pE9rw4xzMWcOqQiLWUx-1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;fontFamily=Helvetica;fontSize=12;fontColor=default;" target="TqdXRPuqLE5ccACaY0yI-65" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="6pE9rw4xzMWcOqQiLWUx-1" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="唯物辩证法" vertex="1">
+          <mxGeometry height="30" width="60" x="975" y="605" as="geometry" />
+        </mxCell>
+        <mxCell id="6pE9rw4xzMWcOqQiLWUx-8" edge="1" parent="1" source="6pE9rw4xzMWcOqQiLWUx-2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;fontFamily=Helvetica;fontSize=12;fontColor=default;" target="6pE9rw4xzMWcOqQiLWUx-1" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="6pE9rw4xzMWcOqQiLWUx-35" edge="1" parent="1" source="6pE9rw4xzMWcOqQiLWUx-2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;fontFamily=Helvetica;fontSize=12;fontColor=default;" target="6pE9rw4xzMWcOqQiLWUx-34" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="6pE9rw4xzMWcOqQiLWUx-49" edge="1" parent="1" source="6pE9rw4xzMWcOqQiLWUx-2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0;exitY=1;exitDx=0;exitDy=0;entryX=1;entryY=0.25;entryDx=0;entryDy=0;fontFamily=Helvetica;fontSize=12;fontColor=default;" target="6pE9rw4xzMWcOqQiLWUx-40">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="955" y="610" />
+              <mxPoint x="890" y="610" />
+              <mxPoint x="890" y="683" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="6pE9rw4xzMWcOqQiLWUx-2" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="辩证唯物主义" vertex="1">
+          <mxGeometry height="30" width="100" x="955" y="525" as="geometry" />
+        </mxCell>
+        <mxCell id="6pE9rw4xzMWcOqQiLWUx-28" edge="1" parent="1" source="6pE9rw4xzMWcOqQiLWUx-3" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;fontFamily=Helvetica;fontSize=12;fontColor=default;" target="6pE9rw4xzMWcOqQiLWUx-23" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="6pE9rw4xzMWcOqQiLWUx-3" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="矛盾分析法" vertex="1">
+          <mxGeometry height="30" width="150" x="930" y="755" as="geometry" />
+        </mxCell>
+        <mxCell id="6pE9rw4xzMWcOqQiLWUx-5" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="量变质变、否定之否定" vertex="1">
+          <mxGeometry height="50" width="145" x="1120" y="595" as="geometry" />
+        </mxCell>
+        <mxCell id="6pE9rw4xzMWcOqQiLWUx-12" edge="1" parent="1" source="6pE9rw4xzMWcOqQiLWUx-10" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;fontFamily=Helvetica;fontSize=12;fontColor=default;" target="TqdXRPuqLE5ccACaY0yI-56" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="6pE9rw4xzMWcOqQiLWUx-10" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="（历史唯物主义）唯物史观" vertex="1">
+          <mxGeometry height="30" width="100" x="1166" y="456" as="geometry" />
+        </mxCell>
+        <mxCell id="6pE9rw4xzMWcOqQiLWUx-13" edge="1" parent="1" source="6pE9rw4xzMWcOqQiLWUx-16" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;fontFamily=Helvetica;fontSize=12;fontColor=default;" target="6pE9rw4xzMWcOqQiLWUx-18" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="6pE9rw4xzMWcOqQiLWUx-14" edge="1" parent="1" source="6pE9rw4xzMWcOqQiLWUx-16" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;fontFamily=Helvetica;fontSize=12;fontColor=default;" target="6pE9rw4xzMWcOqQiLWUx-17" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="6pE9rw4xzMWcOqQiLWUx-15" edge="1" parent="1" source="6pE9rw4xzMWcOqQiLWUx-16" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;fontFamily=Helvetica;fontSize=12;fontColor=default;" target="6pE9rw4xzMWcOqQiLWUx-19" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="6pE9rw4xzMWcOqQiLWUx-16" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="人民群众是历史的创造者" vertex="1">
+          <mxGeometry height="30" width="140" x="1310" y="370" as="geometry" />
+        </mxCell>
+        <mxCell id="6pE9rw4xzMWcOqQiLWUx-17" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="三大表现" vertex="1">
+          <mxGeometry height="30" width="60" x="1350" y="430" as="geometry" />
+        </mxCell>
+        <mxCell id="6pE9rw4xzMWcOqQiLWUx-18" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="制约条件" vertex="1">
+          <mxGeometry height="30" width="60" x="1350" y="310" as="geometry" />
+        </mxCell>
+        <mxCell id="6pE9rw4xzMWcOqQiLWUx-19" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="马克思主义群众观点、群众路线" vertex="1">
+          <mxGeometry height="30" width="125" x="1475" y="370" as="geometry" />
+        </mxCell>
+        <mxCell id="6pE9rw4xzMWcOqQiLWUx-23" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="同一性、斗争性、辩证关系" vertex="1">
+          <mxGeometry height="30" width="90" x="960" y="815" as="geometry" />
+        </mxCell>
+        <mxCell id="6pE9rw4xzMWcOqQiLWUx-30" edge="1" parent="1" source="6pE9rw4xzMWcOqQiLWUx-26" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;fontFamily=Helvetica;fontSize=12;fontColor=default;" target="6pE9rw4xzMWcOqQiLWUx-2" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="6pE9rw4xzMWcOqQiLWUx-26" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="马哲" vertex="1">
+          <mxGeometry height="30" width="60" x="975" y="460" as="geometry" />
+        </mxCell>
+        <mxCell id="6pE9rw4xzMWcOqQiLWUx-29" edge="1" parent="1" source="6pE9rw4xzMWcOqQiLWUx-26" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=-0.054;entryY=0.625;entryDx=0;entryDy=0;entryPerimeter=0;fontFamily=Helvetica;fontSize=12;fontColor=default;" target="6pE9rw4xzMWcOqQiLWUx-10">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="6pE9rw4xzMWcOqQiLWUx-31" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="唯物辩证法的实质和核心的原因" vertex="1">
+          <mxGeometry height="30" width="150" x="1120" y="675" as="geometry" />
+        </mxCell>
+        <mxCell id="6pE9rw4xzMWcOqQiLWUx-38" edge="1" parent="1" source="6pE9rw4xzMWcOqQiLWUx-34" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=1;entryDx=0;entryDy=0;fontFamily=Helvetica;fontSize=12;fontColor=default;" target="TqdXRPuqLE5ccACaY0yI-64">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="6pE9rw4xzMWcOqQiLWUx-34" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="唯物论" vertex="1">
+          <mxGeometry height="30" width="100" x="815" y="525" as="geometry" />
+        </mxCell>
+        <mxCell id="6pE9rw4xzMWcOqQiLWUx-39" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="物质、意识及其关系" vertex="1">
+          <mxGeometry height="30" width="115" x="500" y="350" as="geometry" />
+        </mxCell>
+        <mxCell id="6pE9rw4xzMWcOqQiLWUx-51" edge="1" parent="1" source="6pE9rw4xzMWcOqQiLWUx-40" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=1;entryY=0.5;entryDx=0;entryDy=0;fontFamily=Helvetica;fontSize=12;fontColor=default;" target="6pE9rw4xzMWcOqQiLWUx-42">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="6pE9rw4xzMWcOqQiLWUx-52" edge="1" parent="1" source="6pE9rw4xzMWcOqQiLWUx-40" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=1;entryY=0.5;entryDx=0;entryDy=0;fontFamily=Helvetica;fontSize=12;fontColor=default;" target="6pE9rw4xzMWcOqQiLWUx-43">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="6pE9rw4xzMWcOqQiLWUx-40" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="认识论&lt;div&gt;&lt;br/&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="30" width="60" x="755" y="675" as="geometry" />
+        </mxCell>
+        <mxCell id="6pE9rw4xzMWcOqQiLWUx-53" edge="1" parent="1" source="6pE9rw4xzMWcOqQiLWUx-42" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;fontFamily=Helvetica;fontSize=12;fontColor=default;" target="6pE9rw4xzMWcOqQiLWUx-45" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="6pE9rw4xzMWcOqQiLWUx-54" edge="1" parent="1" source="6pE9rw4xzMWcOqQiLWUx-42" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0;exitY=0;exitDx=0;exitDy=0;entryX=1;entryY=0.75;entryDx=0;entryDy=0;fontFamily=Helvetica;fontSize=12;fontColor=default;" target="6pE9rw4xzMWcOqQiLWUx-44">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="6pE9rw4xzMWcOqQiLWUx-42" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="实践、认识" vertex="1">
+          <mxGeometry height="30" width="70" x="645" y="635" as="geometry" />
+        </mxCell>
+        <mxCell id="6pE9rw4xzMWcOqQiLWUx-63" edge="1" parent="1" source="6pE9rw4xzMWcOqQiLWUx-43" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=1;entryY=0.25;entryDx=0;entryDy=0;fontFamily=Helvetica;fontSize=12;fontColor=default;" target="6pE9rw4xzMWcOqQiLWUx-55">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="600" y="730" />
+              <mxPoint x="600" y="672" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="6pE9rw4xzMWcOqQiLWUx-64" edge="1" parent="1" source="6pE9rw4xzMWcOqQiLWUx-43" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=1;entryY=0.5;entryDx=0;entryDy=0;fontFamily=Helvetica;fontSize=12;fontColor=default;" target="6pE9rw4xzMWcOqQiLWUx-59">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="6pE9rw4xzMWcOqQiLWUx-65" edge="1" parent="1" source="6pE9rw4xzMWcOqQiLWUx-43" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=1;entryY=0.25;entryDx=0;entryDy=0;fontFamily=Helvetica;fontSize=12;fontColor=default;" target="6pE9rw4xzMWcOqQiLWUx-60">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="6pE9rw4xzMWcOqQiLWUx-43" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="真理、价值" vertex="1">
+          <mxGeometry height="30" width="70" x="645" y="715" as="geometry" />
+        </mxCell>
+        <mxCell id="6pE9rw4xzMWcOqQiLWUx-44" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="实践对认识的决定作用" vertex="1">
+          <mxGeometry height="30" width="131" x="474" y="565" as="geometry" />
+        </mxCell>
+        <mxCell id="6pE9rw4xzMWcOqQiLWUx-47" edge="1" parent="1" source="6pE9rw4xzMWcOqQiLWUx-45" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;fontFamily=Helvetica;fontSize=12;fontColor=default;" target="6pE9rw4xzMWcOqQiLWUx-46" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="6pE9rw4xzMWcOqQiLWUx-45" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="实践与认识的辩证运动" vertex="1">
+          <mxGeometry height="30" width="130" x="469" y="635" as="geometry" />
+        </mxCell>
+        <mxCell id="6pE9rw4xzMWcOqQiLWUx-46" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="方法论" vertex="1">
+          <mxGeometry height="30" width="79" x="310" y="635" as="geometry" />
+        </mxCell>
+        <mxCell id="6pE9rw4xzMWcOqQiLWUx-55" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="价值定义、四个特性" vertex="1">
+          <mxGeometry height="30" width="70" x="490" y="665" as="geometry" />
+        </mxCell>
+        <mxCell id="6pE9rw4xzMWcOqQiLWUx-59" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="价值评价" vertex="1">
+          <mxGeometry height="30" width="60" x="490" y="710" as="geometry" />
+        </mxCell>
+        <mxCell id="6pE9rw4xzMWcOqQiLWUx-60" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="真理与价值的辩证统一" vertex="1">
+          <mxGeometry height="30" width="60" x="490" y="750" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>
