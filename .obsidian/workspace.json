@@ -27,7 +27,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Computer Network B.md",
+                "file": "experience/X DOT.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": null,
@@ -35,7 +35,7 @@
                 "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "Computer Network B"
+              "title": "X DOT"
             }
           }
         ],
@@ -176,7 +176,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "Computer Network B.md",
+                "file": "experience/X DOT.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -208,8 +208,9 @@
   },
   "active": "29271bfb77801164",
   "lastOpenFiles": [
-    "信号处理/通信原理.md",
     "Computer Network B.md",
+    "database/IMAGE/Pasted image 20261229203534.png",
+    "信号处理/通信原理.md",
     "database/drawio/马原.drawio",
     "database/drawio/DDR.drawio",
     "database/drawio/network establishment.drawio",
@@ -241,7 +242,6 @@
     "database/IMAGE/exp3_task3_symbol_demod.png",
     "database/IMAGE/exp3_task3_builtin_eyediagram.png",
     "database/IMAGE/exp3_task3_eye_comparison.png",
-    "database/IMAGE/exp3_task3_cluster_recognition.png",
     "信号处理/Quadrature Sampling.md",
     "信号处理/随机信号分析.md",
     "README.md",
