@@ -42,17 +42,12 @@
             "id": "b7e4d780d509e6c5",
             "type": "leaf",
             "state": {
-              "type": "markdown",
+              "type": "drawio-file-view",
               "state": {
-                "file": "随笔.md",
-                "mode": "source",
-                "source": false,
-                "backlinks": null,
-                "propertiesDisplay": null,
-                "inlineTitle": null
+                "file": "database/drawio/Untitled Diagram 1798456604763.drawio"
               },
-              "icon": "lucide-file",
-              "title": "随笔"
+              "icon": "pencil-ruler",
+              "title": "Untitled Diagram 1798456604763"
             }
           }
         ],
@@ -226,14 +221,17 @@
   },
   "active": "b7e4d780d509e6c5",
   "lastOpenFiles": [
-    "database/drawio/Untitled Diagram 1798456604763.drawio",
-    "随笔.md",
-    "experience/X DOT.md",
+    "Antigravity Instructions.md",
+    "tmp.md",
     "Computer Network B.md",
+    "随笔.md",
+    "prompt.md",
+    "PGA112 DEBUB.md",
+    "database/drawio/Untitled Diagram 1798456604763.drawio",
+    "experience/X DOT.md",
     "信号处理/通信原理.md",
     "file:D:/Documents/tmp/马克思主义基本原理_考前突击复习资料.md",
     "database/IMAGE/Pasted image 20261224124942.png",
-    "tmp.md",
     "database/IMAGE/Pasted image 20261221161050.png",
     "database/IMAGE/Pasted image 20261221155710.png",
     "database/IMAGE/屏幕截图 2026-12-21 151328.png",
@@ -252,7 +250,6 @@
     "database/IMAGE/exp3_task3_cluster_recognition.png",
     "信号处理/Quadrature Sampling.md",
     "信号处理/随机信号分析.md",
-    "Antigravity Instructions.md",
     "README.md",
     "信号处理/sheet.md",
     "信号处理/FT.md",
@@ -261,7 +258,6 @@
     "experience/PCB四层板.md",
     "log/8.30.md",
     "Physics.md",
-    "log/routine.md",
     "database/drawio/DDR.drawio",
     "OS/FreeRTOS/sub_canvas.canvas",
     "未命名",
