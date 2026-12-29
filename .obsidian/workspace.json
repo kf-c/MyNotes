@@ -190,8 +190,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 343.833251953125,
-    "collapsed": true
+    "width": 343.833251953125
   },
   "left-ribbon": {
     "hiddenItems": {
@@ -209,6 +208,8 @@
   },
   "active": "29271bfb77801164",
   "lastOpenFiles": [
+    "信号处理/通信原理.md",
+    "Computer Network B.md",
     "database/drawio/马原.drawio",
     "database/drawio/DDR.drawio",
     "database/drawio/network establishment.drawio",
@@ -219,12 +220,10 @@
     "database/drawio/SSB2.drawio",
     "Antigravity Instructions.md",
     "tmp.md",
-    "Computer Network B.md",
     "随笔.md",
     "prompt.md",
     "PGA112 DEBUB.md",
     "experience/X DOT.md",
-    "信号处理/通信原理.md",
     "file:D:/Documents/tmp/马克思主义基本原理_考前突击复习资料.md",
     "database/IMAGE/Pasted image 20261224124942.png",
     "database/IMAGE/Pasted image 20261221161050.png",
@@ -255,7 +254,6 @@
     "OS/FreeRTOS/sub_canvas.canvas",
     "未命名",
     "信号处理/pluto",
-    "信号处理/sheet_原文原图_两页微调版.pdf",
     "test0001.canvas",
     "database/embeded/esp32.canvas",
     "software/cline.canvas",
