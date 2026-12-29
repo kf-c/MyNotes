@@ -27,7 +27,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "随笔.md",
+                "file": "Computer Network B.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": null,
@@ -35,23 +35,11 @@
                 "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "随笔"
-            }
-          },
-          {
-            "id": "b7e4d780d509e6c5",
-            "type": "leaf",
-            "state": {
-              "type": "drawio-file-view",
-              "state": {
-                "file": "database/drawio/马原.drawio"
-              },
-              "icon": "pencil-ruler",
-              "title": "马原"
+              "title": "Computer Network B"
             }
           }
         ],
-        "currentTab": 2
+        "currentTab": 1
       }
     ],
     "direction": "vertical"
@@ -219,10 +207,10 @@
       "drawio-editor:Create new drawio diagram": false
     }
   },
-  "active": "b7e4d780d509e6c5",
+  "active": "29271bfb77801164",
   "lastOpenFiles": [
-    "database/drawio/DDR.drawio",
     "database/drawio/马原.drawio",
+    "database/drawio/DDR.drawio",
     "database/drawio/network establishment.drawio",
     "database/drawio/network.drawio",
     "database/drawio/Sample.drawio",
