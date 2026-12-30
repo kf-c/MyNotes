@@ -129,6 +129,8 @@ ICMP: ip层用于检测网络问题
 | C 类 | `110`  | 192～223 | 24 bit / 8 bit  |
 | D 类 | `1110` | 224～239 | 组播地址            |
 | E 类 | `1111` | 240～255 | 保留用途            |
+其中又有划分处本地地址和全球地址，如192.168.0.0~192.168.255.255，10.0.0.0~10.255.255.255等。
+
 二、三级IP（划分子网，subnetting）
 考虑到两级IP地址利用率低，路由表庞大，于是从主机号中划分几位作为子网号，使用子网掩码确定子网，网络地址  = IP地址 & 子网掩码，默认子网掩码即网络号。
 
@@ -136,34 +138,34 @@ ICMP: ip层用于检测网络问题
 使用网络前缀代替网络号和子网号，如A类地址可用  $IP/8$ 表示；
 - CIDR 把网络前缀都相同的连续的 IP 地址组成 “CIDR 地址块”，将前缀作为统一入口，由此可以形成多级的“路由聚合”（超网）。
 
-
-
-IP多播/组播（v4，v6）（multicast）（不考）
-- 目的：一对多通信；
-- IGMP：使路由器知道网段上的多播组成员信息；
-
-
 #### IP层协议
 
 一、ICMP控制协议
 ICMP就是一个“错误侦测与回报机制”，其 目的就是让主机或路由器能够检测网路的连线 状况（网络通不通、主机是否可达、路由是否 可用），应用如 $PING$ 命令等。
 
 二、路由选择协议
-考虑到资源消耗和信息安全，因特网采用分层的IP路由协议，比如一个路由聚合的系统
+考虑到资源消耗和信息安全，因特网采用分层的IP路由协议，比如一个路由聚合的超网，称之为自治系统（Autonomous System)。
+![[database/IMAGE/Pasted image 20261230192146.png|471]]
+
 
 1.内部网关协议（IGP）
 - RIP(Routing Information Protocol)
+	- 基于UDP的应用层协议；
 	- 基于距离定义的路由选择（即跳数多少）
-	- 路由器仅与相邻路由器交换路由表，依次更新，形成全部路由信息，
+	- 路由器仅与相邻路由器交换路由表，依次更新，形成全部路由信息；好消息收敛快，坏消息收敛慢。
 - OSPF（Open Shortest Path First）
+	- 路由器在链路状态发生变化时，通过泛洪在系统范围内广播周围自身到周围路由器的链路状态信息，由此建立统一的路由表。
+	- 为进一步缩小路由开销，OSPF将AS进一步划分为多个区域。
+	- OSPF特点：基于IP数据报传输，更新收敛较快；
 	- ![281](data:image/svg+xml;charset=utf-8,%3Csvg%20font-family%3D%22-apple-system-body%2C%20ui-sans-serif%2C%20-apple-system%2C%20system-ui%2C%20%26quot%3BSegoe%20UI%26quot%3B%2C%20Helvetica%2C%20%26quot%3BApple%20Color%20Emoji%26quot%3B%2C%20Arial%2C%20sans-serif%2C%20%26quot%3BSegoe%20UI%20Emoji%26quot%3B%2C%20%26quot%3BSegoe%20UI%20Symbol%26quot%3B%22%20font-weight%3D%22400%22%20data-d-component%3D%22svg%22%20fill%3D%22currentColor%22%20style%3D%22color%3Argb\(13%2C%2013%2C%2013\)%22%20viewBox%3D%220%200%20344%20282%22%20width%3D%22100%25%22%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%3E%3Crect%20x%3D%2282%22%20y%3D%226%22%20width%3D%22180%22%20height%3D%22100%22%20rx%3D%2212%22%20fill%3D%22%230D9488%22%20fill-opacity%3D%22.08%22%20stroke%3D%22%230D9488%22%20stroke-width%3D%221.5%22%2F%3E%3Ctext%20x%3D%22172%22%20y%3D%2223%22%20font-size%3D%2212%22%20font-weight%3D%22600%22%20text-anchor%3D%22middle%22%20fill%3D%22%230D9488%22%3EArea%200%EF%BC%88%E9%AA%A8%E5%B9%B2%E5%8C%BA%E5%9F%9F%EF%BC%89%3C%2Ftext%3E%3Cg%20stroke%3D%22currentColor%22%20stroke-opacity%3D%22.5%22%20stroke-width%3D%221.6%22%20fill%3D%22none%22%3E%3Cpath%20d%3D%22M130%2059%20H214%22%2F%3E%3Cpath%20d%3D%22M130%2059%20L105%20119%20M214%2059%20L239%20119%22%2F%3E%3Cpath%20d%3D%22M105%20149%20V185%20M239%20149%20V185%22%2F%3E%3C%2Fg%3E%3Crect%20x%3D%22111%22%20y%3D%2242%22%20width%3D%2238%22%20height%3D%2234%22%20rx%3D%227%22%20fill%3D%22%230D9488%22%20stroke%3D%22%230D9488%22%2F%3E%3Cpath%20d%3D%22M119%2059%20h22%20m-7%20-5%207%205%20-7%205%20m-7%20-10%20-7%205%207%205%22%20stroke%3D%22white%22%20stroke-width%3D%221.3%22%20fill%3D%22none%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%2F%3E%3Crect%20x%3D%22195%22%20y%3D%2242%22%20width%3D%2238%22%20height%3D%2234%22%20rx%3D%227%22%20fill%3D%22%230D9488%22%20stroke%3D%22%230D9488%22%2F%3E%3Cpath%20d%3D%22M203%2059%20h22%20m-7%20-5%207%205%20-7%205%20m-7%20-10%20-7%205%207%205%22%20stroke%3D%22white%22%20stroke-width%3D%221.3%22%20fill%3D%22none%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%2F%3E%3Crect%20x%3D%226%22%20y%3D%22108%22%20width%3D%22161%22%20height%3D%22166%22%20rx%3D%2212%22%20fill%3D%22%2364748b%22%20fill-opacity%3D%22.08%22%20stroke%3D%22%2394A3B8%22%20stroke-dasharray%3D%225%204%22%2F%3E%3Crect%20x%3D%22177%22%20y%3D%22108%22%20width%3D%22161%22%20height%3D%22166%22%20rx%3D%2212%22%20fill%3D%22%2364748b%22%20fill-opacity%3D%22.08%22%20stroke%3D%22%2394A3B8%22%20stroke-dasharray%3D%225%204%22%2F%3E%3Cg%20fill%3D%22currentColor%22%20font-size%3D%2212%22%20text-anchor%3D%22middle%22%20font-weight%3D%22600%22%3E%3Ctext%20x%3D%2286%22%20y%3D%22252%22%3EArea%201%3C%2Ftext%3E%3Ctext%20x%3D%22258%22%20y%3D%22252%22%3EArea%202%3C%2Ftext%3E%3C%2Fg%3E%3Crect%20x%3D%2280%22%20y%3D%22115%22%20width%3D%2250%22%20height%3D%2230%22%20rx%3D%227%22%20fill%3D%22%23D97706%22%20fill-opacity%3D%22.15%22%20stroke%3D%22%23D97706%22%20stroke-width%3D%221.5%22%2F%3E%3Ctext%20x%3D%22105%22%20y%3D%22134%22%20text-anchor%3D%22middle%22%20font-size%3D%2212%22%20font-weight%3D%22600%22%20fill%3D%22%23D97706%22%3EABR%3C%2Ftext%3E%3Ccircle%20cx%3D%22105%22%20cy%3D%22201%22%20r%3D%2216%22%20fill%3D%22%2364748b%22%20fill-opacity%3D%22.18%22%20stroke%3D%22%2364748b%22%2F%3E%3Ccircle%20cx%3D%2268%22%20cy%3D%22224%22%20r%3D%2213%22%20fill%3D%22%2364748b%22%20fill-opacity%3D%22.18%22%20stroke%3D%22%2364748b%22%2F%3E%3Cpath%20d%3D%22M105%20217%20L68%20224%22%20stroke%3D%22currentColor%22%20stroke-opacity%3D%22.5%22%2F%3E%3Ctext%20x%3D%22105%22%20y%3D%22205%22%20font-size%3D%2210%22%20text-anchor%3D%22middle%22%20fill%3D%22currentColor%22%3ER%3C%2Ftext%3E%3Ctext%20x%3D%2268%22%20y%3D%22228%22%20font-size%3D%2210%22%20text-anchor%3D%22middle%22%20fill%3D%22currentColor%22%3ER%3C%2Ftext%3E%3Crect%20x%3D%22214%22%20y%3D%22115%22%20width%3D%2250%22%20height%3D%2230%22%20rx%3D%227%22%20fill%3D%22%23D97706%22%20fill-opacity%3D%22.15%22%20stroke%3D%22%23D97706%22%20stroke-width%3D%221.5%22%2F%3E%3Ctext%20x%3D%22239%22%20y%3D%22134%22%20text-anchor%3D%22middle%22%20font-size%3D%2212%22%20font-weight%3D%22600%22%20fill%3D%22%23D97706%22%3EABR%3C%2Ftext%3E%3Ccircle%20cx%3D%22239%22%20cy%3D%22201%22%20r%3D%2216%22%20fill%3D%22%2364748b%22%20fill-opacity%3D%22.18%22%20stroke%3D%22%2364748b%22%2F%3E%3Ccircle%20cx%3D%22276%22%20cy%3D%22224%22%20r%3D%2213%22%20fill%3D%22%2364748b%22%20fill-opacity%3D%22.18%22%20stroke%3D%22%2364748b%22%2F%3E%3Cpath%20d%3D%22M239%20217%20L276%20224%22%20stroke%3D%22currentColor%22%20stroke-opacity%3D%22.5%22%2F%3E%3Ctext%20x%3D%22239%22%20y%3D%22205%22%20font-size%3D%2210%22%20text-anchor%3D%22middle%22%20fill%3D%22currentColor%22%3ER%3C%2Ftext%3E%3Ctext%20x%3D%22276%22%20y%3D%22228%22%20font-size%3D%2210%22%20text-anchor%3D%22middle%22%20fill%3D%22currentColor%22%3ER%3C%2Ftext%3E%3Ctext%20x%3D%22172%22%20y%3D%2293%22%20text-anchor%3D%22middle%22%20fill%3D%22%230D9488%22%20font-size%3D%2210%22%3E%E8%BF%9E%E6%8E%A5%E5%90%84%E9%9D%9E%E9%AA%A8%E5%B9%B2%E5%8C%BA%E5%9F%9F%3C%2Ftext%3E%3C%2Fsvg%3E)
 	- ABR（区域边界路由器）：负责连接不同区域、传递跨区域路由信息。
-    
-	- DR/BDR（指定路由器/备份指定路由器）：负责优化同一个多路访问网络中的链路状态信息交换（一个以太网段可以连接多个路由器，但主机只有一个网关）
-		- 特点：area内路由器分别组播链路状态信息（LSA），泛洪传播后形成链路数据库，各路由器本地计算出最优的下一跳路由表；area内及时响应变化，
+	- DR/BDR（指定路由器/备份指定路由器）：专门负责Area内链路状态信息广播
 	
 2.外部网关协议(OGP)
 - eBGP
+- 
+3.IP多播
+基于IGMP协议，让路由器知道本局域网参与多播组的主机状态。
 
 #### IPv6
 - 不同于IPv4，IPv6分片在源端进行，它本身不分片，如果发送包>1500,路由器会直接丢弃，并返回错误。
@@ -172,26 +174,37 @@ ICMP就是一个“错误侦测与回报机制”，其 目的就是让主机或
 	- 组播
 	- 任播（根据路由协议，最优化多选一）
 ![[database/IMAGE/Pasted image 20261116111512.png]]
-### 因特网路由选择协议：
-
 
 ### 网络层安全协议
 
-- 数据机密性
-- 数据完整性
-- 数据来源认证
 
-**IPsec**（IPv6强制）
+
+
 
 IP安全数据报
-- Transport Mode
-- Tunnel Mode
+
 
 ### Others
 
-**MPLS**（Multiple Protocol Label Switching）
-位于链路层和网络层之间（更偏向链路层含义）
-由标签决定的控制转发过程（Label Switching Path），类似于ip的别名，（长路由表---短标签表）可以因地制宜控制转发路径、流量走向等。
+一、网络层安全协议
+IP层本身并没有提供数据加密、完整性等保护，由此引入IPsec协议簇，要求实现：
+- 数据机密性
+- 数据完整性
+- 数据来源认证
+IPsec（IPv6强制）实现：
+- Transport Mode
+  在整个运输层报文段的前后分别添加若干控 制信息（ESP加密），再加上 IP 首部，构成 IP 安全数据报。
+- Tunnel Mode
+  在原始的 IP 数据报的前后分别添加若干控 制信息，再加上新的 IP 首部，构成一个 IP 安全数据报。（该方法常用来实现VPN）
+
+
+二、VPN
+基于专用IP地址（本地地址）的网络传输成为专用网，专用网利用公共互联网实现互联互通，这样的专用网又称为虚拟专用网（Virtual Private Network）。
+
+链路层VPN隧道协议：
+        --- MPLS（Multiple Protocol Label Switching）
+- 位于链路层和网络层之间（更偏向链路层含义）
+- 由标签决定的控制转发过程（Label Switching Path），类似于ip的别名，（长路由表---短标签表）可以因地制宜控制转发路径、流量走向等。
 ```
 普通 IP 包
    ↓
@@ -202,14 +215,13 @@ IP安全数据报
 出口 C：移除标签，继续按 IP 转发
 ```
 
-**SDN**（Software Defined Network）---远程集中的大脑
-![[database/IMAGE/Pasted image 20261109195231.png|413]]
+三、SDN（Software Defined Network）---远程集中的大脑
+![[database/IMAGE/Pasted image 20261109195231.png|335]]
 
-![[database/IMAGE/Pasted image 20261109195347.png|316]]
+![[database/IMAGE/Pasted image 20261109195347.png|260]]
 
 
 
-![[database/IMAGE/Pasted image 20261109195630.png|149]]
 ## 运输层
 
 >- 可diy；
@@ -220,7 +232,7 @@ IP安全数据报
 >- Transmission Control Protocol
 >- 面向连接，仅提供单播
 >- 在操作系统内核实现
->
+
 #### 发送重传机制
 > [!quote]-
 > - ARQ（Automatic Repeat reQuest，自动重传请求协议）
