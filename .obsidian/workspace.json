@@ -59,7 +59,7 @@
             }
           }
         ],
-        "currentTab": 1
+        "currentTab": 2
       }
     ],
     "direction": "vertical"
@@ -196,7 +196,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "database/CSMA.md",
+                "file": "Computer Network B.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -226,10 +226,14 @@
       "drawio-editor:Create new drawio diagram": false
     }
   },
-  "active": "29271bfb77801164",
+  "active": "be99377d52db8c7b",
   "lastOpenFiles": [
-    "Computer Network B.md",
+    "database/IMAGE/Pasted image 20261230153932.png",
+    "database/IMAGE/Pasted image 20261230150239.png",
+    "database/IMAGE/Pasted image 20261230150237.png",
+    "database/IMAGE/Pasted image 20261230145841.png",
     "database/CSMA.md",
+    "Computer Network B.md",
     "database/IMAGE/Pasted image 20261230140513.png",
     "随笔.md",
     "experience/X DOT.md",
@@ -253,7 +257,6 @@
     "database/IMAGE/Pasted image 20261221155710.png",
     "database/IMAGE/屏幕截图 2026-12-21 151328.png",
     "database/IMAGE/Pasted image 20261221151332.png",
-    "database/IMAGE/Pasted image 20261221145228.png",
     "experience/Jottings.md",
     "experience/DDR.md",
     "experience/CUBLI.md",
@@ -261,8 +264,6 @@
     "experience/乒乓.md",
     "log/cubli log.md",
     "信号处理/pluto/实验三报告.md",
-    "database/IMAGE/exp3_task3_symbol_demod.png",
-    "database/IMAGE/exp3_task3_builtin_eyediagram.png",
     "信号处理/Quadrature Sampling.md",
     "信号处理/随机信号分析.md",
     "README.md",
