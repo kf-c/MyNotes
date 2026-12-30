@@ -175,15 +175,6 @@ ICMP就是一个“错误侦测与回报机制”，其 目的就是让主机或
 	- 任播（根据路由协议，最优化多选一）
 ![[database/IMAGE/Pasted image 20261116111512.png]]
 
-### 网络层安全协议
-
-
-
-
-
-IP安全数据报
-
-
 ### Others
 
 一、网络层安全协议
@@ -255,8 +246,8 @@ IPsec（IPv6强制）实现：
 > ![[database/IMAGE/Pasted image 20261116122728.png]]
 #### TCP首部
 - 不同于IP，TCP首部校验和包含数据部分；
-- 数据偏移：4bit，单位4Byte，最大偏移60Byte，即最大首部；
-- MSS:Max Segment Size,累积到该值时发送数据报。
+- 数据偏移：4bit，单位4Byte，最大偏移60Byte，即最大IPv4首部；
+- MSS:Maximum Segment Size ，最大报文段长度。
 >[!quote]-
 ![[database/IMAGE/Pasted image 20261123105029.png]]
 #### 滑动收发窗口
@@ -266,6 +257,7 @@ IPsec（IPv6强制）实现：
 #### 小包发送
 发送方糊涂窗口综合症：
 应用端把数据逐字节发送到TCP缓存，TCP逐字节发送，有效载荷比例很低；
+解决：Nagle算法：
 >![[database/IMAGE/Pasted image 20261123192502.png|375]]
 
 接收方糊涂窗口综合症：
@@ -294,18 +286,21 @@ TCP发送窗（即单次报文段数量） = min{cwnd，rwnd}
 >A finish后，B仍可发送数据，否则可直接发送挥手，即三次挥手。
 >![[database/IMAGE/Pasted image 20261123201126.png]]
 
-### **Multipath TCP** 
----同时建立两个TCP子流，实现跨网络的无间断连接。
+### Others
 
-### 运输层安全协议
+一、 Multipath TCP
+---同时建立两个TCP子流，实现跨网络的无间断连接。
+二、输层安全协议
 
 $$
 \underbrace{应用层(http)--SSL/TLS}_{\text{https}}-----网络层
 $$
 
-SSL提供的安全服务：
+SSL（Secure Sockets Layer）提供的安全服务：
 服务器、客户端鉴别，数据加密。
-	![[database/IMAGE/Pasted image 20261123203117.png|449]]
+>Socket 是通信端点（endpoint）的编程抽象。一个 socket 绑定了一个 IP 地址和端口号，从而唯一标识网络中的一个通信端点。应用进程通过 socket 调用操作系统提供的网络功能，不需要直接操作 TCP/IP 协议栈。
+
+![[database/IMAGE/Pasted image 20261123203117.png|449]]
 
 
 ### UDP

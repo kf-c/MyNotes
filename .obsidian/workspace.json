@@ -57,6 +57,23 @@
               "icon": "lucide-file",
               "title": "Computer Network B"
             }
+          },
+          {
+            "id": "28cc5175e5c91e8b",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "随笔.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
+              },
+              "icon": "lucide-file",
+              "title": "随笔"
+            }
           }
         ],
         "currentTab": 2
@@ -228,16 +245,16 @@
   },
   "active": "be99377d52db8c7b",
   "lastOpenFiles": [
+    "随笔.md",
+    "Computer Network B.md",
     "database/IMAGE/Pasted image 20261230192146.png",
     "database/drawio/network establishment.drawio",
-    "Computer Network B.md",
     "database/IMAGE/Pasted image 20261230153932.png",
     "database/IMAGE/Pasted image 20261230150239.png",
     "database/IMAGE/Pasted image 20261230150237.png",
     "database/IMAGE/Pasted image 20261230145841.png",
     "database/CSMA.md",
     "database/IMAGE/Pasted image 20261230140513.png",
-    "随笔.md",
     "experience/X DOT.md",
     "database/IMAGE/Pasted image 20261229203534.png",
     "信号处理/通信原理.md",
@@ -256,7 +273,6 @@
     "database/IMAGE/Pasted image 20261224124942.png",
     "database/IMAGE/Pasted image 20261221161050.png",
     "database/IMAGE/Pasted image 20261221155710.png",
-    "database/IMAGE/屏幕截图 2026-12-21 151328.png",
     "experience/Jottings.md",
     "experience/DDR.md",
     "experience/CUBLI.md",
