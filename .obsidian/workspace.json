@@ -15,7 +15,10 @@
               "state": {
                 "file": "随笔.md",
                 "mode": "source",
-                "source": false
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
               },
               "icon": "lucide-file",
               "title": "随笔"
@@ -27,7 +30,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "随笔.md",
+                "file": "database/CSMA.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": null,
@@ -35,7 +38,24 @@
                 "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "随笔"
+              "title": "CSMA"
+            }
+          },
+          {
+            "id": "be99377d52db8c7b",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Computer Network B.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
+              },
+              "icon": "lucide-file",
+              "title": "Computer Network B"
             }
           }
         ],
@@ -176,7 +196,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "随笔.md",
+                "file": "database/CSMA.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -208,8 +228,11 @@
   },
   "active": "29271bfb77801164",
   "lastOpenFiles": [
-    "experience/X DOT.md",
     "Computer Network B.md",
+    "database/CSMA.md",
+    "database/IMAGE/Pasted image 20261230140513.png",
+    "随笔.md",
+    "experience/X DOT.md",
     "database/IMAGE/Pasted image 20261229203534.png",
     "信号处理/通信原理.md",
     "database/drawio/马原.drawio",
@@ -222,7 +245,6 @@
     "database/drawio/SSB2.drawio",
     "Antigravity Instructions.md",
     "tmp.md",
-    "随笔.md",
     "prompt.md",
     "PGA112 DEBUB.md",
     "file:D:/Documents/tmp/马克思主义基本原理_考前突击复习资料.md",
@@ -241,7 +263,6 @@
     "信号处理/pluto/实验三报告.md",
     "database/IMAGE/exp3_task3_symbol_demod.png",
     "database/IMAGE/exp3_task3_builtin_eyediagram.png",
-    "database/IMAGE/exp3_task3_eye_comparison.png",
     "信号处理/Quadrature Sampling.md",
     "信号处理/随机信号分析.md",
     "README.md",
@@ -250,7 +271,6 @@
     "experience/CS2.md",
     "experience/CNC.md",
     "experience/PCB四层板.md",
-    "log/8.30.md",
     "OS/FreeRTOS/sub_canvas.canvas",
     "未命名",
     "信号处理/pluto",
