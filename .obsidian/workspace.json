@@ -47,7 +47,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Computer Network B.md",
+                "file": "随笔.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": null,
@@ -55,7 +55,7 @@
                 "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "Computer Network B"
+              "title": "随笔"
             }
           },
           {
@@ -213,7 +213,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "Computer Network B.md",
+                "file": "随笔.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -245,8 +245,8 @@
   },
   "active": "be99377d52db8c7b",
   "lastOpenFiles": [
-    "随笔.md",
     "Computer Network B.md",
+    "随笔.md",
     "database/IMAGE/Pasted image 20261230192146.png",
     "database/drawio/network establishment.drawio",
     "database/IMAGE/Pasted image 20261230153932.png",
