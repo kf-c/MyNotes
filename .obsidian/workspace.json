@@ -47,7 +47,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "随笔.md",
+                "file": "信号处理/随机信号分析.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": null,
@@ -55,7 +55,7 @@
                 "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "随笔"
+              "title": "随机信号分析"
             }
           },
           {
@@ -213,7 +213,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "随笔.md",
+                "file": "信号处理/随机信号分析.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -245,8 +245,19 @@
   },
   "active": "be99377d52db8c7b",
   "lastOpenFiles": [
-    "Computer Network B.md",
+    "database/IMAGE/Pasted image 20270101150450.png",
+    "database/IMAGE/Pasted image 20270101150348.png",
+    "database/IMAGE/Pasted image 20270101150320.png",
+    "信号处理/通信原理.md",
+    "信号处理/DFT.md",
+    "信号处理/Quadrature Sampling.md",
+    "信号处理/sheet.md",
+    "信号处理/FT.md",
+    "信号处理/随机信号分析.md",
+    "信号处理/pluto/Matlab.md",
     "随笔.md",
+    "信号处理/pluto/实验三报告.md",
+    "Computer Network B.md",
     "database/IMAGE/Pasted image 20261230192146.png",
     "database/drawio/network establishment.drawio",
     "database/IMAGE/Pasted image 20261230153932.png",
@@ -257,7 +268,6 @@
     "database/IMAGE/Pasted image 20261230140513.png",
     "experience/X DOT.md",
     "database/IMAGE/Pasted image 20261229203534.png",
-    "信号处理/通信原理.md",
     "database/drawio/马原.drawio",
     "database/drawio/DDR.drawio",
     "database/drawio/network.drawio",
@@ -271,23 +281,14 @@
     "PGA112 DEBUB.md",
     "file:D:/Documents/tmp/马克思主义基本原理_考前突击复习资料.md",
     "database/IMAGE/Pasted image 20261224124942.png",
-    "database/IMAGE/Pasted image 20261221161050.png",
-    "database/IMAGE/Pasted image 20261221155710.png",
     "experience/Jottings.md",
     "experience/DDR.md",
     "experience/CUBLI.md",
     "experience/股.md",
     "experience/乒乓.md",
     "log/cubli log.md",
-    "信号处理/pluto/实验三报告.md",
-    "信号处理/Quadrature Sampling.md",
-    "信号处理/随机信号分析.md",
     "README.md",
-    "信号处理/sheet.md",
-    "信号处理/FT.md",
     "experience/CS2.md",
-    "experience/CNC.md",
-    "experience/PCB四层板.md",
     "OS/FreeRTOS/sub_canvas.canvas",
     "未命名",
     "信号处理/pluto",
