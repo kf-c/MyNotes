@@ -42,23 +42,6 @@
             }
           },
           {
-            "id": "be99377d52db8c7b",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "信号处理/随机信号分析.md",
-                "mode": "source",
-                "source": false,
-                "backlinks": null,
-                "propertiesDisplay": null,
-                "inlineTitle": null
-              },
-              "icon": "lucide-file",
-              "title": "随机信号分析"
-            }
-          },
-          {
             "id": "28cc5175e5c91e8b",
             "type": "leaf",
             "state": {
@@ -74,9 +57,26 @@
               "icon": "lucide-file",
               "title": "随笔"
             }
+          },
+          {
+            "id": "bf45dadbe634b7a2",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "信号处理/随机信号分析.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
+              },
+              "icon": "lucide-file",
+              "title": "随机信号分析"
+            }
           }
         ],
-        "currentTab": 2
+        "currentTab": 3
       }
     ],
     "direction": "vertical"
@@ -243,8 +243,10 @@
       "drawio-editor:Create new drawio diagram": false
     }
   },
-  "active": "be99377d52db8c7b",
+  "active": "bf45dadbe634b7a2",
   "lastOpenFiles": [
+    "随笔.md",
+    "信号处理/随机信号分析.md",
     "database/IMAGE/Pasted image 20270101154844.png",
     "database/IMAGE/Pasted image 20270101150450.png",
     "database/IMAGE/Pasted image 20270101150348.png",
@@ -254,9 +256,7 @@
     "信号处理/Quadrature Sampling.md",
     "信号处理/sheet.md",
     "信号处理/FT.md",
-    "信号处理/随机信号分析.md",
     "信号处理/pluto/Matlab.md",
-    "随笔.md",
     "信号处理/pluto/实验三报告.md",
     "Computer Network B.md",
     "database/IMAGE/Pasted image 20261230192146.png",
@@ -268,7 +268,6 @@
     "database/CSMA.md",
     "database/IMAGE/Pasted image 20261230140513.png",
     "experience/X DOT.md",
-    "database/IMAGE/Pasted image 20261229203534.png",
     "database/drawio/马原.drawio",
     "database/drawio/DDR.drawio",
     "database/drawio/network.drawio",
