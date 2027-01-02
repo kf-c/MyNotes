@@ -47,7 +47,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "随笔.md",
+                "file": "信号处理/DSP.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": null,
@@ -55,7 +55,7 @@
                 "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "随笔"
+              "title": "DSP"
             }
           },
           {
@@ -64,7 +64,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "信号处理/随机信号分析.md",
+                "file": "信号处理/DFT.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": null,
@@ -72,11 +72,11 @@
                 "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "随机信号分析"
+              "title": "DFT"
             }
           }
         ],
-        "currentTab": 3
+        "currentTab": 2
       }
     ],
     "direction": "vertical"
@@ -213,7 +213,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "信号处理/随机信号分析.md",
+                "file": "信号处理/DSP.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -243,19 +243,22 @@
       "drawio-editor:Create new drawio diagram": false
     }
   },
-  "active": "bf45dadbe634b7a2",
+  "active": "28cc5175e5c91e8b",
   "lastOpenFiles": [
-    "随笔.md",
+    "信号处理/Quadrature Sampling.md",
+    "信号处理/sheet.md",
+    "信号处理/FT.md",
+    "信号处理/通信原理.md",
     "信号处理/随机信号分析.md",
+    "随笔.md",
+    "信号处理/DFT.md",
+    "experience/DDR.md",
+    "database/CSMA.md",
+    "信号处理/DSP.md",
     "database/IMAGE/Pasted image 20270101154844.png",
     "database/IMAGE/Pasted image 20270101150450.png",
     "database/IMAGE/Pasted image 20270101150348.png",
     "database/IMAGE/Pasted image 20270101150320.png",
-    "信号处理/通信原理.md",
-    "信号处理/DFT.md",
-    "信号处理/Quadrature Sampling.md",
-    "信号处理/sheet.md",
-    "信号处理/FT.md",
     "信号处理/pluto/Matlab.md",
     "信号处理/pluto/实验三报告.md",
     "Computer Network B.md",
@@ -265,7 +268,6 @@
     "database/IMAGE/Pasted image 20261230150239.png",
     "database/IMAGE/Pasted image 20261230150237.png",
     "database/IMAGE/Pasted image 20261230145841.png",
-    "database/CSMA.md",
     "database/IMAGE/Pasted image 20261230140513.png",
     "experience/X DOT.md",
     "database/drawio/马原.drawio",
@@ -281,7 +283,6 @@
     "PGA112 DEBUB.md",
     "file:D:/Documents/tmp/马克思主义基本原理_考前突击复习资料.md",
     "experience/Jottings.md",
-    "experience/DDR.md",
     "experience/CUBLI.md",
     "experience/股.md",
     "experience/乒乓.md",
